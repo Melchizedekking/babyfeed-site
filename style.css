@@ -1,103 +1,113 @@
 /* --- General Settings --- */
-/* --- General Settings --- */
-/* --- General Settings --- */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box; /* Ensures padding doesn't break the width */
+    margin: 0;
+    padding: 0;
+}
 
 body {
     font-family: 'Inter', sans-serif;
-    background-color: #fcfdfd; /* Very light grey/white background */
+    background-color: #fafafa; 
     color: #333;
-    margin: 0;
-        align-items: center;
-    margin-bottom: 15px;
-    margin-top: 15px;
+    line-height: 1.5;
 }
 
-.service-image img {
-    width: 100px;
-    height: 100px;
-    object-fit: cover;
-    border-radius: 10px;
+/* --- Navigation Bar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eaeaea;
 }
 
-.service-details h4 {
-    margin-top: 0;
-    margin-bottom: 5px;
+.menu-icon, .bag-icon {
+    font-size: 20px;
+    color: #555;
 }
 
-.price {
-    color: #558c6d; /* Green color for the price */
-    font-size: 1.2rem;
-    font-0 5px 0;
+.logo {
+    font-family: serif; /* Matches the elegant look in your screenshot */
+    font-size: 22px;
+    color: #3b2a1a;
 }
 
-hr {
-    border: 0;
-    height: 1px;
-    background: #eee;
-    margin: 15px 0;
-}: 0;
-    line-height: 1.6;
-}
-
+/* --- Main Container (Fixes Left/Right Spacing) --- */
 .container {
-    max-width:     align-items: center;
-    margin-bottom: 15px;
-    margin-top: 15px;
-}
-
-.service-image img {
-    width: 100px;
-    height: 100px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.service-details h4 {
-    margin-top: 0;
-    margin-bottom: 5px;
-}
-
-.price {
-    color: #558c6d; /* Green color for the price */
-    font-size: 1.2rem;
-    font-weight: 700;
-    margin: 0 0 5px 0;
-}
-
-hr {
-    border: 0;
-    height: 1px;
-    background: #eee;
-    margin: 15px 0;
-}; /* Keeps it looking like a mobile app on desktop too */
+    max-width: 500px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 20px; /* This gives the even spacing on left and right */
+    width: 100%;
 }
 
-/* --- Typography --- */
-h2 { color: #2e5a40; font-size: 1.8rem; margin-bottom: 10px; }
-h3 { color: #2e5a40; font-size: 1.4rem; margin-top: 30px; margin-bottom: 15px; }
-h4 { margin: 10px 0 5px 0; font-size: 1.1rem; color: #111; }
-p { font-size: 0.95rem; color: #555; }
+/* --- Hero Section --- */
+.hero h1 {
+    color: #2e5a40;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
 
-/* --- Grid Layout for the 4 Cards --- */
+.hero p {
+    color: #555;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    background-color: #1e9b52;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px; /* Pill shape */
+    font-size: 1rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* --- Support Grid --- */
+.support-section h2, .services-section h2 {
+    color: #2e5a40;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    margin-top: 30px;
+}
+
 .grid-container {
     display: grid;
-    grid-template-columns: 1fr 1fr; /* 2 columns */
-    gap: 15px; /* Space between cards */
+    grid-template-columns: 1fr 1fr; /* 2 equal columns */
+    gap: 15px; 
 }
 
 .card {
     padding: 20px 15px;
-    border-radius: 12px; /* Rounded corners */
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
 }
 
-/* Card Background Colors (Matching your screenshot) */
-.card-pink { background-color: #f9ecef; }
+.card h3 {
+    font-size: 1.1rem;
+    margin: 10px 0 5px 0;
+    color: #111;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Card Background Colors */
+.card-pink { background-color: #fceef1; }
 .card-yellow { background-color: #fdf5dc; }
-.card-purple { background-color: #efecf7; }
-.card-green { background-color: #e6f1ea; }
+.card-purple { background-color: #f0edf7; }
+.card-green { background-color: #e8f3ec; }
 
 /* Icon Colors */
 .icon-pink { color: #b06c7c; font-size: 24px; }
@@ -105,17 +115,22 @@ p { font-size: 0.95rem; color: #555; }
 .icon-purple { color: #72639c; font-size: 24px; }
 .icon-green { color: #558c6d; font-size: 24px; }
 
-/* --- Services List Layout --- */
+/* --- Popular Services --- */
 .services-section {
     background-color: #ffffff;
     padding: 20px;
     border-radius: 12px;
     margin-top: 30px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.03); /* Very soft shadow */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Soft shadow */
+    margin-bottom: 30px;
+}
+
+.services-section h2 {
+    margin-top: 0;
 }
 
 .service-item {
-    display: flex; /* Places image next to text */
+    display: flex;
     gap: 15px;
     align-items: center;
     margin-bottom: 15px;
@@ -123,27 +138,34 @@ p { font-size: 0.95rem; color: #555; }
 }
 
 .service-image img {
-    width: 100px;
-    height: 100px;
+    width: 90px;
+    height: 90px;
     object-fit: cover;
     border-radius: 10px;
 }
 
-.service-details h4 {
-    margin-top: 0;
+.service-details h3 {
+    font-size: 1.1rem;
     margin-bottom: 5px;
+    color: #111;
 }
 
 .price {
-    color: #558c6d; /* Green color for the price */
+    color: #1e9b52; /* Green color */
     font-size: 1.2rem;
     font-weight: 700;
-    margin: 0 0 5px 0;
+    margin-bottom: 5px;
+}
+
+.service-details p {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 0;
 }
 
 hr {
     border: 0;
     height: 1px;
     background: #eee;
-    margin: 15px 0;
+    margin: 20px 0;
 }
