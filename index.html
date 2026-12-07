@@ -11,6 +11,18 @@
 </head>
 <body>
 
+    <!-- TOP BAR (Phone & 24/7) -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+447350576426">+44 7350 576426</a>
+        </div>
+        <div class="top-bar-right">
+            <i class="fa-regular fa-clock"></i>
+            <span>24/7</span>
+        </div>
+    </div>
+
     <!-- Navigation Bar -->
     <header class="navbar">
         <i class="fa-solid fa-bars menu-icon"></i>
@@ -18,12 +30,12 @@
         <i class="fa-solid fa-bag-shopping bag-icon"></i>
     </header>
 
-    <!-- Main Container (Fixes alignment) -->
+    <!-- Main Container -->
     <div class="container">
-       <!-- NEW HERO CARD (Add this) -->
+       
+        <!-- NEW HERO CARD -->
         <section class="hero-card">
             <!-- Replace the src with your actual image later -->
-            
             <img src="hero-image.jpg" alt="Baby feeding" class="hero-image">
             
             <div class="hero-content">
@@ -101,13 +113,36 @@
                 <div class="service-details">
                     <h3>Postnatal home visit</h3>
                     <p class="price">£100</p>
-                    <p>Practical feeding support in your own home.</p>
+                    <p>Practical feeding support in your own home, up to 90 minutes.</p>
                 </div>
             </div>
 
         </section>
 
     </div> <!-- End of Container -->
+
+    <!-- FLOATING ACTION BUTTONS (Phone & WhatsApp) -->
+    <div class="floating-contact-wrapper">
+        <!-- The Arrow Toggle Button -->
+        <button class="toggle-contact-btn" id="toggle-btn">
+            <i class="fa-solid fa-chevron-up" id="toggle-icon"></i>
+        </button>
+
+        <!-- The Actual Buttons (Hidden by default) -->
+        <div class="contact-options" id="contact-options">
+            <!-- Phone Button -->
+            <a href="tel:+447350576426" class="float-btn phone-btn" title="Call Us">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+            <!-- WhatsApp Button -->
+            <a href="https://wa.me/447350576426" target="_blank" class="float-btn whatsapp-btn" title="Chat on WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Link to your new JavaScript file -->
+    <script src="script.js"></script>
 
 </body>
 </html>
