@@ -37,11 +37,11 @@
             <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
         </div>
         <ul class="side-menu-links">
-            <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
-            <li><a href="#"><i class="fa-regular fa-heart"></i> Services</a></li>
-            <li><a href="#"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
-            <li><a href="#"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
-            <li><a href="#"><i class="fa-regular fa-user"></i> About</a></li>
+            <li><a href="#home-section" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="#services-section" class="menu-link"><i class="fa-regular fa-heart"></i> Services</a></li>
+            <li><a href="#bookings-section" class="menu-link"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
+            <li><a href="#find-us-section" class="menu-link"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
+            <li><a href="#about-section" class="menu-link"><i class="fa-regular fa-user"></i> About</a></li>
         </ul>
     </div>
     <div class="menu-overlay" id="menu-overlay"></div>
@@ -49,7 +49,7 @@
     <!-- Main Container -->
     <div class="container">
        
-        <!-- NEW HERO CARD -->
+        <!-- HERO CARD -->
         <section class="hero-card">
             <img src="hero-image.jpg" alt="Baby feeding" class="hero-image">
             <div class="hero-content">
@@ -59,8 +59,8 @@
             </div>
         </section>
       
-        <!-- Hero Text & Button -->
-        <section class="hero">
+        <!-- Hero Text & Button (ABOUT SECTION) -->
+        <section class="hero" id="about-section">
             <h1>Welcome to Babyfeed</h1>
             <p>Personalised antenatal and postnatal feeding education and support, delivered with care, knowledge and compassion.</p>
             <button class="cta-btn">Explore our services <i class="fa-solid fa-arrow-right"></i></button>
@@ -94,7 +94,7 @@
         </section>
 
         <!-- Popular Services Section -->
-        <section class="services-section">
+        <section class="services-section" id="services-section">
             <h2>Our popular services</h2>
             
             <div class="service-item">
@@ -135,22 +135,21 @@
             </div>
         </section>
 
-        <!-- Discovery Banner -->
-        <section class="discovery-banner">
+        <!-- Discovery Banner (BOOKINGS SECTION) -->
+        <section class="discovery-banner" id="bookings-section">
             <h2>Let's get to know each other!</h2>
             <h3>Your first 15 minutes are on us.</h3>
             <p>Book a complimentary discovery call to discuss your feeding goals and how Babyfeed can support you.</p>
-            <a href="#" class="banner-btn">Book a free discovery call</a>
+            <!-- UPDATED: Now acts as a phone call link -->
+            <a href="tel:+447350576426" class="banner-btn">Book a free discovery call</a>
         </section>
 
-        <!-- UPDATED: Where we support families (Essex Map) -->
-        <section class="location-section">
-            <h2>Where we support families</h2>
+        <!-- Location Section (HOME & FIND US SECTION) -->
+        <section class="location-section" id="home-section">
+            <h2 id="find-us-section">Where we support families</h2>
             <p>Home visits across:</p>
             
-            <!-- Map Container -->
             <div class="map-wrapper">
-                <!-- The iframe now loads a zoomed-in view of Essex with a red pin marker -->
                 <iframe 
                     src="https://maps.google.com/maps?q=Essex,%20UK&t=&z=10&ie=UTF8&iwloc=&output=embed" 
                     width="100%" 
@@ -161,7 +160,6 @@
                     referrerpolicy="no-referrer-when-downgrade">
                 </iframe>
                 
-                <!-- The Dark "Get Directions" Button overlay -->
                 <a href="https://goo.gl/maps/Essex" target="_blank" class="directions-btn">
                     <i class="fa-solid fa-location-dot"></i> GET DIRECTIONS
                     <i class="fa-solid fa-chevron-down"></i>
@@ -193,7 +191,11 @@
         <button class="toggle-contact-btn" id="toggle-btn">
             <i class="fa-solid fa-chevron-down" id="toggle-icon"></i>
         </button>
+        
         <div class="contact-options" id="contact-options">
+            <a href="mailto:admin.Babyfeed@gmail.com" class="float-btn email-btn" title="Email Us">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
             <a href="tel:+447350576426" class="float-btn phone-btn" title="Call Us">
                 <i class="fa-solid fa-phone"></i>
             </a>
@@ -205,23 +207,23 @@
 
     <!-- BOTTOM NAVIGATION BAR -->
     <nav class="bottom-nav">
-        <a href="#" class="bottom-nav-item active">
+        <a href="#home-section" class="bottom-nav-item nav-link active">
             <i class="fa-solid fa-house"></i>
             <span>Home</span>
         </a>
-        <a href="#" class="bottom-nav-item">
+        <a href="#services-section" class="bottom-nav-item nav-link">
             <i class="fa-regular fa-heart"></i>
             <span>Services</span>
         </a>
-        <a href="#" class="bottom-nav-item">
+        <a href="#bookings-section" class="bottom-nav-item nav-link">
             <i class="fa-regular fa-calendar"></i>
             <span>Bookings</span>
         </a>
-        <a href="#" class="bottom-nav-item">
+        <a href="#find-us-section" class="bottom-nav-item nav-link">
             <i class="fa-solid fa-location-dot"></i>
             <span>Find us</span>
         </a>
-        <a href="#" class="bottom-nav-item">
+        <a href="#about-section" class="bottom-nav-item nav-link">
             <i class="fa-regular fa-user"></i>
             <span>About</span>
         </a>
@@ -229,4 +231,4 @@
 
     <script src="script.js"></script>
 </body>
-            </html>
+                    </html>
