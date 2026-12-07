@@ -1,19 +1,39 @@
 document.addEventListener("DOMContentLoaded", function() {
-    const toggleBtn = document.getElementById('toggle-btn');
+    
+    /* --- 1. FLOATING WHATSAPP/PHONE BUTTON LOGIC --- */
+    const toggleContactBtn = document.getElementById('toggle-btn');
     const contactOptions = document.getElementById('contact-options');
     const toggleIcon = document.getElementById('toggle-icon');
 
-    toggleBtn.addEventListener('click', () => {
-        // Toggle the 'hidden' class
-        contactOptions.classList.toggle('hidden');
-        
-        // Change the arrow direction based on whether it's hidden or not
-        if (contactOptions.classList.contains('hidden')) {
-            // Buttons are now hidden, so arrow should point UP (to open)
-            toggleIcon.classList.replace('fa-chevron-down', 'fa-chevron-up');
-        } else {
-            // Buttons are now visible, so arrow should point DOWN (to close)
-            toggleIcon.classList.replace('fa-chevron-up', 'fa-chevron-down');
-        }
+    if (toggleContactBtn) {
+        toggleContactBtn.addEventListener('click', () => {
+            contactOptions.classList.toggle('hidden');
+            
+            if (contactOptions.classList.contains('hidden')) {
+                toggleIcon.classList.replace('fa-chevron-down', 'fa-chevron-up');
+            } else {
+                toggleIcon.classList.replace('fa-chevron-up', 'fa-chevron-down');
+            }
+        });
+    }
+
+    /* --- 2. SIDE MENU (HAMBURGER) LOGIC --- */
+    const hamburgerMenu = document.getElementById('hamburger-menu');
+    const sideMenu = document.getElementById('side-menu');
+    const closeMenu = document.getElementById('close-menu');
+    const menuOverlay = document.getElementById('menu-overlay');
+
+    hamburgerMenu.addEventListener('click', () => {
+        sideMenu.classList.add('open');
+        menuOverlay.classList.add('open');
     });
+
+    function closeSideMenu() {
+        sideMenu.classList.remove('open');
+        menuOverlay.classList.remove('open');
+    }
+
+    closeMenu.addEventListener('click', closeSideMenu);
+    menuOverlay.addEventListener('click', closeSideMenu);
+
 });
