@@ -7,12 +7,22 @@
     padding: 0;
 }
 
+html {
+    /* Makes the jump to links smooth instead of instant */
+    scroll-behavior: smooth; 
+}
+
 body {
     font-family: 'Inter', sans-serif;
     background-color: #fafafa; 
     color: #333;
     line-height: 1.5;
     padding-bottom: 80px; 
+}
+
+/* Adds space so the header doesn't cover the title when jumping to a section */
+section[id] {
+    scroll-margin-top: 80px;
 }
 
 /* --- TOP BAR --- */
@@ -245,7 +255,6 @@ hr { border: 0; height: 1px; background: #eee; margin: 20px 0; }
     width: 100%;
     height: 100%;
     border: none;
-    /* Grayscale filter to match the black/white map in your screenshot */
     filter: grayscale(100%) contrast(1.1); 
 }
 
@@ -305,7 +314,7 @@ hr { border: 0; height: 1px; background: #eee; margin: 20px 0; }
 .copyright { font-size: 0.8rem !important; }
 
 /* =========================================
-   FLOATING WHATSAPP & PHONE BUTTONS
+   FLOATING WHATSAPP, EMAIL & PHONE BUTTONS
    ========================================= */
 .floating-contact-wrapper {
     position: fixed;
@@ -344,6 +353,8 @@ hr { border: 0; height: 1px; background: #eee; margin: 20px 0; }
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
     transition: transform 0.2s ease;
 }
+
+.email-btn { background-color: #ffffff; color: #333; }
 .phone-btn { background-color: #333333; }
 .whatsapp-btn { background-color: #25D366; }
 
@@ -370,4 +381,4 @@ hr { border: 0; height: 1px; background: #eee; margin: 20px 0; }
 .bottom-nav-item i { font-size: 20px; }
 .bottom-nav-item.active, .bottom-nav-item:hover {
     color: #2e5a40; font-weight: 600;
-    }
+        }
