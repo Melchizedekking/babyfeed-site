@@ -4,14 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BabyFeed</title>
-    <!-- Link to your CSS file -->
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body>
+<!-- Added id="top" to the body so the Home button always goes to the very top -->
+<body id="top">
 
-    <!-- TOP BAR (Phone & 24/7) -->
+    <!-- TOP BAR -->
     <div class="top-bar">
         <div class="top-bar-left">
             <i class="fa-solid fa-phone"></i>
@@ -37,7 +36,8 @@
             <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
         </div>
         <ul class="side-menu-links">
-            <li><a href="#home-section" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
+            <!-- UPDATED: Home link now points to #top -->
+            <li><a href="#top" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
             <li><a href="#services-section" class="menu-link"><i class="fa-regular fa-heart"></i> Services</a></li>
             <li><a href="#bookings-section" class="menu-link"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
             <li><a href="#find-us-section" class="menu-link"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
@@ -47,8 +47,8 @@
     <div class="menu-overlay" id="menu-overlay"></div>
 
     <!-- Main Container -->
-    <!-- UPDATED: Moved the 'id="home-section"' here so it scrolls all the way to the top -->
-    <div class="container" id="home-section">
+    <!-- REMOVED the id from here to prevent conflicts -->
+    <div class="container">
        
         <!-- HERO CARD -->
         <section class="hero-card">
@@ -144,9 +144,8 @@
             <a href="tel:+447350576426" class="banner-btn">Book a free discovery call</a>
         </section>
 
-        <!-- Location Section (FIND US SECTION) -->
+        <!-- Location Section -->
         <section class="location-section">
-            <!-- UPDATED: id is on the h2 so it stops right at the map title -->
             <h2 id="find-us-section">Where we support families</h2>
             <p>Home visits across:</p>
             
@@ -208,7 +207,8 @@
 
     <!-- BOTTOM NAVIGATION BAR -->
     <nav class="bottom-nav">
-        <a href="#home-section" class="bottom-nav-item nav-link active">
+        <!-- UPDATED: Home link now points to #top -->
+        <a href="#top" class="bottom-nav-item nav-link active">
             <i class="fa-solid fa-house"></i>
             <span>Home</span>
         </a>
