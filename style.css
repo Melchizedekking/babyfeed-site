@@ -287,17 +287,17 @@ hr {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(20px);
-    transition: all 0.3s ease;
-}
-
-/* Class added by JavaScript to show buttons */
-.contact-options.show {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
+    transition: all 0.3s ease;
+}
+
+/* Class added by JavaScript to hide buttons */
+.contact-options.hidden {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
 }
 
 /* Styling for the floating action buttons */
@@ -326,4 +326,4 @@ hr {
 
 .whatsapp-btn {
     background-color: #25D366; 
-}
+    }
