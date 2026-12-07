@@ -8,7 +8,6 @@
 }
 
 html {
-    /* Makes the jump to links smooth instead of instant */
     scroll-behavior: smooth; 
 }
 
@@ -20,8 +19,8 @@ body {
     padding-bottom: 80px; 
 }
 
-/* Adds space so the header doesn't cover the title when jumping to a section */
-section[id] {
+/* Adds space so headers don't cover the titles when jumping to a section */
+section[id], h2[id] {
     scroll-margin-top: 80px;
 }
 
@@ -381,4 +380,4 @@ hr { border: 0; height: 1px; background: #eee; margin: 20px 0; }
 .bottom-nav-item i { font-size: 20px; }
 .bottom-nav-item.active, .bottom-nav-item:hover {
     color: #2e5a40; font-weight: 600;
-        }
+}
