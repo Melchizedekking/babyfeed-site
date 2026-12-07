@@ -22,6 +22,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const sideMenu = document.getElementById('side-menu');
     const closeMenu = document.getElementById('close-menu');
     const menuOverlay = document.getElementById('menu-overlay');
+    const menuLinks = document.querySelectorAll('.menu-link'); // Get all links in the side menu
 
     hamburgerMenu.addEventListener('click', () => {
         sideMenu.classList.add('open');
@@ -35,5 +36,22 @@ document.addEventListener("DOMContentLoaded", function() {
 
     closeMenu.addEventListener('click', closeSideMenu);
     menuOverlay.addEventListener('click', closeSideMenu);
+
+    // Close menu automatically when a link inside it is clicked
+    menuLinks.forEach(link => {
+        link.addEventListener('click', closeSideMenu);
+    });
+
+    /* --- 3. BOTTOM NAV ACTIVE STATE LOGIC --- */
+    const bottomNavItems = document.querySelectorAll('.bottom-nav-item');
+    
+    bottomNavItems.forEach(item => {
+        item.addEventListener('click', function() {
+            // Remove 'active' class from all items
+            bottomNavItems.forEach(nav => nav.classList.remove('active'));
+            // Add 'active' class to the clicked item
+            this.classList.add('active');
+        });
+    });
 
 });
