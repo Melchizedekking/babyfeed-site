@@ -25,19 +25,33 @@
 
     <!-- Navigation Bar -->
     <header class="navbar">
-        <i class="fa-solid fa-bars menu-icon"></i>
+        <i class="fa-solid fa-bars menu-icon" id="hamburger-menu"></i>
         <div class="logo">BabyFeed</div>
         <i class="fa-solid fa-bag-shopping bag-icon"></i>
     </header>
+
+    <!-- SLIDE-OUT MENU -->
+    <div class="side-menu" id="side-menu">
+        <div class="side-menu-header">
+            <div class="logo">BabyFeed</div>
+            <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
+        </div>
+        <ul class="side-menu-links">
+            <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="#"><i class="fa-regular fa-heart"></i> Services</a></li>
+            <li><a href="#"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
+            <li><a href="#"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
+            <li><a href="#"><i class="fa-regular fa-user"></i> About</a></li>
+        </ul>
+    </div>
+    <div class="menu-overlay" id="menu-overlay"></div>
 
     <!-- Main Container -->
     <div class="container">
        
         <!-- NEW HERO CARD -->
         <section class="hero-card">
-            <!-- Replace the src with your actual image later -->
             <img src="hero-image.jpg" alt="Baby feeding" class="hero-image">
-            
             <div class="hero-content">
                 <h1>Your feeding journey.<br>Our support.</h1>
                 <p>Helping you prepare, understand and navigate your baby's feeding journey with confidence.</p>
@@ -55,30 +69,22 @@
         <!-- How can we support you Grid -->
         <section class="support-section">
             <h2>How can we support you?</h2>
-            
             <div class="grid-container">
-                <!-- Card 1 -->
                 <div class="card card-pink">
                     <i class="fa-solid fa-heart-pulse icon-pink"></i>
                     <h3>Antenatal support</h3>
                     <p>Prepare for your baby's arrival and feeding journey.</p>
                 </div>
-
-                <!-- Card 2 -->
                 <div class="card card-yellow">
                     <i class="fa-solid fa-baby icon-yellow"></i>
                     <h3>Postnatal support</h3>
                     <p>Practical feeding guidance in the comfort of your home.</p>
                 </div>
-
-                <!-- Card 3 -->
                 <div class="card card-purple">
                     <i class="fa-solid fa-graduation-cap icon-purple"></i>
                     <h3>Feeding education</h3>
                     <p>Learn about breastfeeding, expressing and bottle feeding.</p>
                 </div>
-
-                <!-- Card 4 -->
                 <div class="card card-green">
                     <i class="fa-regular fa-calendar-check icon-green"></i>
                     <h3>Book support</h3>
@@ -91,7 +97,6 @@
         <section class="services-section">
             <h2>Our popular services</h2>
             
-            <!-- Service 1 -->
             <div class="service-item">
                 <div class="service-image">
                     <img src="https://via.placeholder.com/150" alt="Consultation">
@@ -105,7 +110,6 @@
             
             <hr>
 
-            <!-- Service 2 -->
             <div class="service-item">
                 <div class="service-image">
                     <img src="https://via.placeholder.com/150" alt="Home Visit">
@@ -117,32 +121,112 @@
                 </div>
             </div>
 
+            <hr>
+
+            <div class="service-item">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&q=80&w=150&h=150" alt="Antenatal Workshop">
+                </div>
+                <div class="service-details">
+                    <h3>Antenatal group workshop</h3>
+                    <p class="price">£60</p>
+                    <p>Three-hour workshop per couple.</p>
+                </div>
+            </div>
         </section>
+
+        <!-- Discovery Banner -->
+        <section class="discovery-banner">
+            <h2>Let's get to know each other!</h2>
+            <h3>Your first 15 minutes are on us.</h3>
+            <p>Book a complimentary discovery call to discuss your feeding goals and how Babyfeed can support you.</p>
+            <a href="#" class="banner-btn">Book a free discovery call</a>
+        </section>
+
+        <!-- NEW: Where we support families (UPDATED WITH MAP) -->
+        <section class="location-section">
+            <h2>Where we support families</h2>
+            <p>Home visits across Essex:</p>
+            
+            <!-- Map Container -->
+            <div class="map-wrapper">
+                <!-- The iframe uses a Google Maps embed of Essex, UK -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2481358.955254299!2d0.43109075!3d51.749025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d8f0b8a5e0e4bd%3A0x6a7b9a2f4b4b4b4b!2sEssex!5e0!3m2!1sen!2suk!4v1620000000000!5m2!1sen!2suk" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                
+                <!-- The Dark "Get Directions" Button overlay -->
+                <a href="https://goo.gl/maps/Essex" target="_blank" class="directions-btn">
+                    <i class="fa-solid fa-location-dot"></i> GET DIRECTIONS
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+            </div>
+            
+            <p class="small-text">Contact us to confirm availability in your area.</p>
+        </section>
+
+        <!-- Enquiry Box -->
+        <section class="enquiry-box">
+            <h3>Have a question? We're happy to help.</h3>
+            <a href="https://wa.me/447350576426" target="_blank" class="enquiry-btn">
+                Make an enquiry <i class="fa-regular fa-comment-dots"></i>
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <h2 class="footer-logo">Babyfeed</h2>
+            <p>Supporting you, one feeding journey at a time.</p>
+            <p class="copyright">© Babyfeed</p>
+        </footer>
 
     </div> <!-- End of Container -->
 
-    <!-- FLOATING ACTION BUTTONS (Phone & WhatsApp) -->
+    <!-- FLOATING ACTION BUTTONS -->
     <div class="floating-contact-wrapper">
-        <!-- The Arrow Toggle Button (Starts as 'down' because buttons are visible) -->
         <button class="toggle-contact-btn" id="toggle-btn">
             <i class="fa-solid fa-chevron-down" id="toggle-icon"></i>
         </button>
-
-        <!-- The Actual Buttons (No 'hidden' class, so they show immediately) -->
         <div class="contact-options" id="contact-options">
-            <!-- Phone Button -->
             <a href="tel:+447350576426" class="float-btn phone-btn" title="Call Us">
                 <i class="fa-solid fa-phone"></i>
             </a>
-            <!-- WhatsApp Button -->
             <a href="https://wa.me/447350576426" target="_blank" class="float-btn whatsapp-btn" title="Chat on WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
             </a>
         </div>
     </div>
 
-    <!-- Link to your JavaScript file -->
-    <script src="script.js"></script>
+    <!-- BOTTOM NAVIGATION BAR -->
+    <nav class="bottom-nav">
+        <a href="#" class="bottom-nav-item active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#" class="bottom-nav-item">
+            <i class="fa-regular fa-heart"></i>
+            <span>Services</span>
+        </a>
+        <a href="#" class="bottom-nav-item">
+            <i class="fa-regular fa-calendar"></i>
+            <span>Bookings</span>
+        </a>
+        <a href="#" class="bottom-nav-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Find us</span>
+        </a>
+        <a href="#" class="bottom-nav-item">
+            <i class="fa-regular fa-user"></i>
+            <span>About</span>
+        </a>
+    </nav>
 
+    <script src="script.js"></script>
 </body>
-    </html>
+</html>
