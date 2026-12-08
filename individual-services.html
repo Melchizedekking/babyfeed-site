@@ -9,6 +9,26 @@
     
     <!-- Custom inline CSS specifically for this page's layout -->
     <style>
+        /* --- FLOWER BACKGROUND STYLES --- */
+        .container {
+            position: relative; /* Needed for the background positioning */
+            background-image: 
+                url('flowers-top.jpeg'),
+                url('flowers-top.jpeg'),
+                url('flowers-top.jpeg'),
+                url('flowers-top.jpeg');
+            background-position: 
+                top left, 
+                top right, 
+                bottom left, 
+                bottom right;
+            background-repeat: no-repeat;
+            background-size: 150px; /* Adjust this size to make flowers bigger or smaller */
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+
+        /* --- MAIN HEADER STYLES --- */
         .services-header-banner {
             text-align: center;
             margin: 20px 0 30px;
@@ -18,7 +38,7 @@
             border: 2px solid #eaf1eb;
         }
         .services-header-banner h1 {
-            font-family: 'Georgia', serif; /* Fallback serif font */
+            font-family: 'Georgia', serif;
             color: #1e5631;
             font-size: 2.2rem;
             font-style: italic;
@@ -36,6 +56,8 @@
             font-style: italic;
             font-size: 0.9rem;
         }
+
+        /* --- SECTION TITLE --- */
         .services-section-title {
             text-align: center;
             color: #2e5a40;
@@ -54,7 +76,7 @@
             font-size: 1.2rem;
         }
 
-        /* 2x2 Grid */
+        /* --- GRID & CARDS --- */
         .service-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -220,7 +242,7 @@
         </div>
 
         <!-- Section Title -->
-        <h2 class="services-section-title">Individual Services</h2>
+        <h2 class="services-section-title">1. Individual Services</h2>
 
         <div class="service-grid">
             
@@ -331,4 +353,4 @@
 
     <script src="script.js"></script>
 </body>
-                </html>
+</html>
