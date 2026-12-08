@@ -7,35 +7,40 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Custom inline CSS specifically for this page's layout -->
     <style>
-        /* --- FLOWER BACKGROUND STYLES --- */
-        .container {
-            position: relative; /* Needed for the background positioning */
-            background-image: 
-                url('flowers-top.jpeg'),
-                url('flowers-top.jpeg'),
-                url('flowers-top.jpeg'),
-                url('flowers-top.jpeg');
-            background-position: 
-                top left, 
-                top right, 
-                bottom left, 
-                bottom right;
-            background-repeat: no-repeat;
-            background-size: 150px; /* Adjust this size to make flowers bigger or smaller */
-            padding-top: 30px;
-            padding-bottom: 30px;
+        /* --- FLOWER BANNER STYLES (Replaces the 4-corner background) --- */
+        .flower-banner {
+            width: 100vw; /* Takes full width of screen */
+            position: relative;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            margin-top: -20px; /* Pulls it up slightly under the navbar */
+            margin-bottom: 20px;
+            text-align: center;
+            background-color: #fafafa; /* Matches body background */
+        }
+
+        .flower-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            max-height: 180px; /* Prevents it from taking up the whole screen */
         }
 
         /* --- MAIN HEADER STYLES --- */
         .services-header-banner {
             text-align: center;
-            margin: 20px 0 30px;
-            padding: 20px;
+            margin: 0 20px 30px;
+            padding: 25px 20px;
             background-color: #f8fbf8;
             border-radius: 16px;
             border: 2px solid #eaf1eb;
+            position: relative;
+            z-index: 2; /* Ensures it sits above the flowers */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
         }
         .services-header-banner h1 {
             font-family: 'Georgia', serif;
@@ -93,17 +98,12 @@
             align-items: center;
         }
 
-        /* Card Colors */
         .card-light-green { background-color: #eaf5ea; border: 1px solid #d0e7d0; }
         .card-light-pink { background-color: #fdf0f3; border: 1px solid #f2d7de; }
         .card-light-yellow { background-color: #fdf8e3; border: 1px solid #f0e6c8; }
         .card-light-purple { background-color: #f5eff9; border: 1px solid #e2d7ed; }
 
-        /* Icons */
-        .card-icon {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
+        .card-icon { font-size: 2.5rem; margin-bottom: 10px; }
         .icon-green { color: #4a7c59; }
         .icon-pink { color: #d47a8f; }
         .icon-yellow { color: #c9a84c; }
@@ -132,36 +132,11 @@
         
         .price-tag.free { color: #4a7c59; font-style: italic; }
         
-        .service-card p {
-            font-size: 0.85rem;
-            color: #444;
-            margin-bottom: 5px;
-            line-height: 1.3;
-        }
+        .service-card p { font-size: 0.85rem; color: #444; margin-bottom: 5px; line-height: 1.3; }
 
-        .teaching-list {
-            list-style: none;
-            padding: 0;
-            margin: 10px 0 0;
-            text-align: left;
-            width: 100%;
-        }
-        
-        .teaching-list li {
-            font-size: 0.8rem;
-            color: #444;
-            margin-bottom: 5px;
-            display: flex;
-            align-items: flex-start;
-            gap: 5px;
-            line-height: 1.2;
-        }
-        
-        .teaching-list li::before {
-            content: "♡";
-            color: #d47a8f;
-            font-size: 0.9rem;
-        }
+        .teaching-list { list-style: none; padding: 0; margin: 10px 0 0; text-align: left; width: 100%; }
+        .teaching-list li { font-size: 0.8rem; color: #444; margin-bottom: 5px; display: flex; align-items: flex-start; gap: 5px; line-height: 1.2; }
+        .teaching-list li::before { content: "♡"; color: #d47a8f; font-size: 0.9rem; }
         
         .workshop-details {
             background-color: rgba(255,255,255,0.5);
@@ -173,11 +148,8 @@
             color: #333;
         }
 
-        /* Responsive tweaks for very small screens */
         @media (max-width: 360px) {
-            .service-grid {
-                grid-template-columns: 1fr;
-            }
+            .service-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -231,9 +203,14 @@
     <div class="menu-overlay" id="menu-overlay"></div>
 
     <!-- Main Container -->
-    <div class="container">
+    <div class="container" style="padding-top: 0;"> <!-- Removed top padding to let banner touch the navbar -->
         
-        <!-- Header matching the top of your image -->
+        <!-- NEW: Full-width Flower Banner -->
+        <div class="flower-banner">
+            <img src="flowers-top.jpeg" alt="Floral Banner">
+        </div>
+
+        <!-- Header Box -->
         <div class="services-header-banner">
             <h1>Babyfeed ♡</h1>
             <h2>Breastfeeding Support</h2>
@@ -246,7 +223,7 @@
 
         <div class="service-grid">
             
-            <!-- Card 1: Discovery Call -->
+            <!-- Card 1 -->
             <div class="service-card card-light-green">
                 <i class="fa-solid fa-phone card-icon icon-green"></i>
                 <h3>15-Minute Discovery Call</h3>
@@ -254,7 +231,7 @@
                 <p>Introductory call, get to know you and family.</p>
             </div>
 
-            <!-- Card 2: 45-Min Consultation -->
+            <!-- Card 2 -->
             <div class="service-card card-light-pink">
                 <i class="fa-solid fa-clipboard-list card-icon icon-pink"></i>
                 <h3>45-Minute Personalised Consultation Call</h3>
@@ -262,7 +239,7 @@
                 <p>Detailed Clinical Consultation and care plan.</p>
             </div>
 
-            <!-- Card 3: Group Workshop -->
+            <!-- Card 3 -->
             <div class="service-card card-light-yellow">
                 <i class="fa-solid fa-users card-icon icon-yellow"></i>
                 <h3>Group Antenatal Feeding Workshop</h3>
@@ -281,7 +258,7 @@
                 </ul>
             </div>
 
-            <!-- Card 4: Private Workshop -->
+            <!-- Card 4 -->
             <div class="service-card card-light-purple">
                 <i class="fa-solid fa-house-chimney card-icon icon-purple"></i>
                 <h3>Private Antenatal Feeding Workshop</h3>
