@@ -6,6 +6,148 @@
     <title>Postnatal Home Visits Support - BabyFeed</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom inline CSS specifically for this page's layout -->
+    <style>
+        /* Added inline style to make the logo link look normal */
+        .logo-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .services-header-banner {
+            text-align: center;
+            margin: 20px 0 30px;
+            padding: 20px;
+            background-color: #f8fbf8;
+            border-radius: 16px;
+            border: 2px solid #eaf1eb;
+        }
+        .services-header-banner h1 {
+            font-family: 'Georgia', serif;
+            color: #1e5631;
+            font-size: 2.2rem;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        .services-header-banner h2 {
+            color: #2e5a40;
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .services-header-banner p {
+            color: #555;
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+        .services-section-title {
+            text-align: center;
+            color: #2e5a40;
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .services-section-title::before, .services-section-title::after {
+            content: "♡";
+            color: #a3c9a8;
+            font-size: 1.2rem;
+        }
+
+        /* Grid for Home Visits */
+        .home-visits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .service-card {
+            border-radius: 20px;
+            padding: 20px 10px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Card Colors */
+        .card-light-purple { background-color: #f5eff9; border: 1px solid #e2d7ed; }
+        .card-light-green { background-color: #eaf5ea; border: 1px solid #d0e7d0; }
+        .card-light-pink { background-color: #fdf0f3; border: 1px solid #f2d7de; }
+
+        /* Icons */
+        .card-icon { font-size: 2.5rem; margin-bottom: 10px; }
+        .icon-purple { color: #8c6eb5; }
+        .icon-green { color: #4a7c59; }
+        .icon-pink { color: #d47a8f; }
+
+        .service-card h3 {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            color: #333;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+        
+        .price-tag {
+            font-family: 'Georgia', serif;
+            font-size: 1.8rem;
+            color: #1e5631;
+            font-weight: bold;
+            margin: 10px 0;
+            background-color: rgba(255,255,255,0.6);
+            padding: 2px 15px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+        
+        .service-card p {
+            font-size: 0.85rem;
+            color: #444;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .teaching-list {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+            text-align: left;
+            width: 100%;
+        }
+        
+        .teaching-list li {
+            font-size: 0.8rem;
+            color: #444;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 5px;
+            line-height: 1.2;
+        }
+        
+        .teaching-list li::before {
+            content: "✔";
+            color: #4a7c59;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        /* Responsive for Mobile - Stacks the 3 columns into 1 */
+        @media (max-width: 768px) {
+            .home-visits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 <body id="top">
 
@@ -24,27 +166,28 @@
     <!-- Navigation Bar -->
     <header class="navbar">
         <i class="fa-solid fa-bars menu-icon" id="hamburger-menu"></i>
-        <div class="logo">BabyFeed</div>
+        <!-- LOGO LINK -->
+        <a href="index.html" class="logo logo-link">BabyFeed</a>
         <i class="fa-solid fa-bag-shopping bag-icon"></i>
     </header>
 
     <!-- SLIDE-OUT MENU -->
     <div class="side-menu" id="side-menu">
         <div class="side-menu-header">
-            <div class="logo">BabyFeed</div>
+            <a href="index.html" class="logo logo-link">BabyFeed</a>
             <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
         </div>
         <ul class="side-menu-links">
             <li><a href="index.html" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
             
-            <li class="dropdown">
+            <li class="dropdown open">
                 <a href="javascript:void(0);" class="menu-link dropdown-toggle" id="services-toggle">
                     <i class="fa-regular fa-heart"></i> Services 
                     <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
                 </a>
                 <ul class="sub-menu" id="services-submenu">
                     <li><a href="individual-services.html" class="sub-link">Individual Services</a></li>
-                    <!-- THIS LINK IS NOW ACTIVE AND HIGHLIGHTED -->
+                    <!-- ACTIVE LINK -->
                     <li><a href="postnatal-home-visits.html" class="sub-link" style="color: #1e9b52 !important; font-weight: 700 !important;">Postnatal Home Visits Support</a></li>
                     <li><a href="babyfeed-packages.html" class="sub-link">BabyFeed Packages</a></li>
                 </ul>
@@ -60,12 +203,70 @@
     <!-- Main Container -->
     <div class="container">
         
-        <!-- Page Title -->
-        <section class="hero" style="margin-top: 20px;">
-            <h1>Postnatal Home Visits Support</h1>
-            <p>Practical feeding support in the comfort of your own home, up to 90 minutes.</p>
-        </section>
+        <!-- Header matching the top of your image -->
+        <div class="services-header-banner">
+            <h1>Babyfeed ♡</h1>
+            <h2>Breastfeeding Support</h2>
+            <p>Educate ♡ Support ♡ Empower</p>
+            <p style="font-size: 0.75rem; margin-top: 5px;">"Because every parent deserves the right support at every stage."</p>
+        </div>
+
+        <!-- Section Title -->
+        <h2 class="services-section-title">Postnatal Home Visits Support</h2>
+        <p style="text-align: center; font-size: 0.9rem; color: #555; margin-bottom: 25px; font-style: italic;">
+            ♡ Supporting you and your baby, from bump to beyond ♡
+        </p>
+
+        <div class="home-visits-grid">
+            
+            <!-- Card 1: Postnatal Feeding Home Visit -->
+            <div class="service-card card-light-purple">
+                <i class="fa-solid fa-house-chimney-window card-icon icon-purple"></i>
+                <h3>BabyFeed Postnatal Feeding Home Visit</h3>
+                <p style="font-weight: 600; margin-bottom: 0;">up to 90 minutes</p>
+                <span class="price-tag">£100</span>
+                <p>Clinical assessment and practical support in the comfort of your home.</p>
+                <p>This also includes personalised feeding plan.</p>
+                <p style="font-size: 0.75rem; margin-top: auto; text-align: left; width: 100%;">
+                    <i class="fa-solid fa-location-dot" style="color: #8c6eb5; margin-right: 5px;"></i>
+                    In Braintree, Witham, Halstead.<br>
+                    <em>Can cover neighbouring areas with additional cost.</em>
+                </p>
+            </div>
+
+            <!-- Card 2: Gentle Start Package -->
+            <div class="service-card card-light-green">
+                <i class="fa-solid fa-house-chimney-heart card-icon icon-green"></i>
+                <h3>BabyFeed Gentle Start Package</h3>
+                <span class="price-tag">£125</span>
+                <p style="font-weight: 600; margin-bottom: 10px;">(up to 90 minutes)</p>
+                <p>This is a clinical assessment and practical support in the comfort of your home.</p>
+                <p style="font-weight: 600; margin-top: auto;">With care plan and follow up call within 7 days.</p>
+            </div>
+
+            <!-- Card 3: Continued Care Package -->
+            <div class="service-card card-light-pink">
+                <i class="fa-solid fa-users card-icon icon-pink"></i>
+                <h3>BabyFeed Continued Care Package</h3>
+                <span class="price-tag">£220</span>
+                <p style="font-weight: 600; margin-bottom: 10px;">This includes:</p>
+                <ul class="teaching-list">
+                    <li>X2 postnatal home visits for lactation support.</li>
+                    <li>Clinical assessment and practical support in the comfort of your home.</li>
+                    <li>Personalised Feeding plan</li>
+                    <li>Follow up call</li>
+                </ul>
+            </div>
+
+        </div>
         
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <h2 class="footer-logo">Babyfeed</h2>
+            <p>Supporting you, one feeding journey at a time.</p>
+            <p class="copyright">© Babyfeed</p>
+        </footer>
+
     </div> <!-- End of Container -->
 
     <!-- FLOATING ACTION BUTTONS -->
@@ -115,4 +316,4 @@
 
     <script src="script.js"></script>
 </body>
-          </html>
+</html>
