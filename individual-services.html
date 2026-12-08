@@ -43,7 +43,7 @@
                     <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
                 </a>
                 <ul class="sub-menu" id="services-submenu">
-                    <!-- Highlighted as active -->
+                    <!-- This link is highlighted because we are currently on this page -->
                     <li><a href="individual-services.html" class="sub-link" style="color: #1e9b52 !important; font-weight: 700 !important;">Individual Services</a></li>
                     <li><a href="#" class="sub-link">Postnatal Home Visits Support</a></li>
                     <li><a href="#" class="sub-link">BabyFeed Packages</a></li>
@@ -59,12 +59,14 @@
 
     <!-- Main Container -->
     <div class="container">
-        <!-- Just a simple title so you know you're on the new page -->
+        
+        <!-- Page Title (You can add your specific services content below this) -->
         <section class="hero" style="margin-top: 20px;">
             <h1>Individual Services</h1>
             <p>Welcome to our individual services page. Here you will find detailed information about our one-on-one support options.</p>
         </section>
-    </div> 
+        
+    </div> <!-- End of Container -->
 
     <!-- FLOATING ACTION BUTTONS -->
     <div class="floating-contact-wrapper">
@@ -93,7 +95,7 @@
         </a>
         
         <!-- Marked as active because we are on a Services page -->
-        <a href="individual-services.html" class="bottom-nav-item nav-link active">
+        <a href="javascript:void(0);" class="bottom-nav-item nav-link active" id="bottom-services-btn">
             <i class="fa-regular fa-heart"></i>
             <span>Services</span>
         </a>
@@ -112,6 +114,7 @@
         </a>
     </nav>
 
+    <!-- Link to your external script.js -->
     <script src="script.js"></script>
 </body>
 </html>
