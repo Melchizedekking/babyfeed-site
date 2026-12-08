@@ -1,14 +1,13 @@
 document.addEventListener("DOMContentLoaded", function() {
     
-    /* --- 1. FLOATING WHATSAPP/PHONE BUTTON LOGIC --- */
+    /* --- 1. FLOATING CONTACT BUTTONS --- */
     const toggleContactBtn = document.getElementById('toggle-btn');
     const contactOptions = document.getElementById('contact-options');
     const toggleIcon = document.getElementById('toggle-icon');
 
-    if (toggleContactBtn) {
+    if (toggleContactBtn && contactOptions) {
         toggleContactBtn.addEventListener('click', () => {
             contactOptions.classList.toggle('hidden');
-            
             if (contactOptions.classList.contains('hidden')) {
                 toggleIcon.classList.replace('fa-chevron-down', 'fa-chevron-up');
             } else {
@@ -17,58 +16,57 @@ document.addEventListener("DOMContentLoaded", function() {
         });
     }
 
-    /* --- 2. SIDE MENU (HAMBURGER) & DROPDOWN LOGIC --- */
+    /* --- 2. SIDE MENU & DROPDOWN --- */
     const hamburgerMenu = document.getElementById('hamburger-menu');
     const sideMenu = document.getElementById('side-menu');
     const closeMenu = document.getElementById('close-menu');
     const menuOverlay = document.getElementById('menu-overlay');
-    const menuLinks = document.querySelectorAll('.side-menu-links a:not(.dropdown-toggle)'); 
     
-    // Dropdown Elements
     const servicesToggle = document.getElementById('services-toggle');
-    const servicesDropdown = servicesToggle.parentElement; 
+    const servicesDropdown = servicesToggle ? servicesToggle.parentElement : null; 
 
     function openSideMenu() {
-        sideMenu.classList.add('open');
-        menuOverlay.classList.add('open');
+        if(sideMenu) sideMenu.classList.add('open');
+        if(menuOverlay) menuOverlay.classList.add('open');
     }
 
     function closeSideMenu() {
-        sideMenu.classList.remove('open');
-        menuOverlay.classList.remove('open');
-        servicesDropdown.classList.remove('open'); // Close dropdown when menu closes
+        if(sideMenu) sideMenu.classList.remove('open');
+        if(menuOverlay) menuOverlay.classList.remove('open');
+        if(servicesDropdown) servicesDropdown.classList.remove('open'); 
     }
 
-    hamburgerMenu.addEventListener('click', openSideMenu);
-    closeMenu.addEventListener('click', closeSideMenu);
-    menuOverlay.addEventListener('click', closeSideMenu);
+    if (hamburgerMenu) hamburgerMenu.addEventListener('click', openSideMenu);
+    if (closeMenu) closeMenu.addEventListener('click', closeSideMenu);
+    if (menuOverlay) menuOverlay.addEventListener('click', closeSideMenu);
 
-    // Toggle the Services Dropdown inside side menu
-    servicesToggle.addEventListener('click', function(e) {
-        e.preventDefault();
-        servicesDropdown.classList.toggle('open');
-    });
+    if (servicesToggle) {
+        servicesToggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            servicesDropdown.classList.toggle('open');
+        });
+    }
 
-    // Close menu automatically when a standard link or sub-link is clicked
+    // Close menu when links are clicked
+    const menuLinks = document.querySelectorAll('.side-menu-links a:not(.dropdown-toggle)'); 
     menuLinks.forEach(link => {
         link.addEventListener('click', closeSideMenu);
     });
 
-    /* --- 3. BOTTOM NAV ACTIVE STATE & SERVICES LOGIC --- */
+    /* --- 3. BOTTOM NAV --- */
     const bottomNavItems = document.querySelectorAll('.bottom-nav-item');
     const bottomServicesBtn = document.getElementById('bottom-services-btn');
     
-    // When bottom "Services" is clicked
-    bottomServicesBtn.addEventListener('click', function() {
-        openSideMenu();
-        servicesDropdown.classList.add('open'); 
-        
-        // Handle active state
-        bottomNavItems.forEach(nav => nav.classList.remove('active'));
-        this.classList.add('active');
-    });
+    if (bottomServicesBtn) {
+        bottomServicesBtn.addEventListener('click', function() {
+            openSideMenu();
+            if(servicesDropdown) servicesDropdown.classList.add('open'); 
+            
+            bottomNavItems.forEach(nav => nav.classList.remove('active'));
+            this.classList.add('active');
+        });
+    }
 
-    // Handle standard bottom nav links
     bottomNavItems.forEach(item => {
         if(item.id !== 'bottom-services-btn') {
             item.addEventListener('click', function() {
@@ -78,19 +76,14 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 
-    /* --- 4. "EXPLORE OUR SERVICES" BUTTONS LOGIC (FIXED) --- */
-    // Target the class we added to the HTML
+    /* --- 4. EXPLORE SERVICES BUTTONS --- */
     const exploreServiceBtns = document.querySelectorAll('.explore-services-btn');
-    
     exploreServiceBtns.forEach(btn => {
         btn.addEventListener('click', function() {
-            // Trigger the exact same actions as the bottom menu button
             openSideMenu();
-            servicesDropdown.classList.add('open');
-            
-            // Highlight the bottom menu Services button
+            if(servicesDropdown) servicesDropdown.classList.add('open');
             bottomNavItems.forEach(nav => nav.classList.remove('active'));
-            bottomServicesBtn.classList.add('active');
+            if(bottomServicesBtn) bottomServicesBtn.classList.add('active');
         });
     });
 
