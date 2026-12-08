@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function() {
         });
     }
 
-    /* --- 2. SIDE MENU (HAMBURGER) LOGIC --- */
+    /* --- 2. SIDE MENU (HAMBURGER) & DROPDOWN LOGIC --- */
     const hamburgerMenu = document.getElementById('hamburger-menu');
     const sideMenu = document.getElementById('side-menu');
     const closeMenu = document.getElementById('close-menu');
@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function() {
     
     // Dropdown Elements
     const servicesToggle = document.getElementById('services-toggle');
-    const servicesDropdown = servicesToggle.parentElement; // The <li> with class "dropdown"
+    const servicesDropdown = servicesToggle.parentElement; 
 
     function openSideMenu() {
         sideMenu.classList.add('open');
@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", function() {
     function closeSideMenu() {
         sideMenu.classList.remove('open');
         menuOverlay.classList.remove('open');
-        // Optional: Close the dropdown when the side menu is closed
+        // Close the dropdown when the side menu is closed
         servicesDropdown.classList.remove('open'); 
     }
 
@@ -44,28 +44,26 @@ document.addEventListener("DOMContentLoaded", function() {
     closeMenu.addEventListener('click', closeSideMenu);
     menuOverlay.addEventListener('click', closeSideMenu);
 
-    // Toggle the Services Dropdown
+    // Toggle the Services Dropdown inside side menu
     servicesToggle.addEventListener('click', function(e) {
         e.preventDefault();
         servicesDropdown.classList.toggle('open');
     });
 
-    // Close menu automatically when a link inside it is clicked (excluding the dropdown toggle)
+    // Close menu automatically when a standard link or sub-link is clicked
     menuLinks.forEach(link => {
         link.addEventListener('click', closeSideMenu);
     });
 
-    /* --- 3. BOTTOM NAV ACTIVE STATE & SERVICES BUTTON LOGIC --- */
+    /* --- 3. BOTTOM NAV ACTIVE STATE & SERVICES LOGIC --- */
     const bottomNavItems = document.querySelectorAll('.bottom-nav-item');
     const bottomServicesBtn = document.getElementById('bottom-services-btn');
     
-    // Open side menu and Services dropdown when bottom "Services" is clicked
+    // When bottom "Services" is clicked, open side menu and expand the dropdown
     bottomServicesBtn.addEventListener('click', function() {
         openSideMenu();
-        // Open the dropdown automatically
         servicesDropdown.classList.add('open'); 
         
-        // Handle active state visually
         bottomNavItems.forEach(nav => nav.classList.remove('active'));
         this.classList.add('active');
     });
