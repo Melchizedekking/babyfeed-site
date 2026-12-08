@@ -6,6 +6,14 @@
     <title>BabyFeed</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Added inline style to make the logo link look normal -->
+    <style>
+        .logo-link {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
 </head>
 <body id="top">
 
@@ -24,26 +32,25 @@
     <!-- Navigation Bar -->
     <header class="navbar">
         <i class="fa-solid fa-bars menu-icon" id="hamburger-menu"></i>
-        <div class="logo">BabyFeed</div>
+        <!-- UPDATED: Made the logo a link to home -->
+        <a href="index.html" class="logo logo-link">BabyFeed</a>
         <i class="fa-solid fa-bag-shopping bag-icon"></i>
     </header>
 
     <!-- SLIDE-OUT MENU -->
     <div class="side-menu" id="side-menu">
         <div class="side-menu-header">
-            <div class="logo">BabyFeed</div>
+            <a href="index.html" class="logo logo-link">BabyFeed</a>
             <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
         </div>
         <ul class="side-menu-links">
-            <li><a href="#top" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="index.html" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
             
-            <!-- Services Dropdown -->
             <li class="dropdown">
                 <a href="javascript:void(0);" class="menu-link dropdown-toggle" id="services-toggle">
                     <i class="fa-regular fa-heart"></i> Services 
                     <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
                 </a>
-                <!-- Sub-menu -->
                 <ul class="sub-menu" id="services-submenu">
                     <li><a href="individual-services.html" class="sub-link">Individual Services</a></li>
                     <li><a href="postnatal-home-visits.html" class="sub-link">Postnatal Home Visits Support</a></li>
@@ -51,9 +58,9 @@
                 </ul>
             </li>
 
-            <li><a href="#bookings-section" class="menu-link"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
-            <li><a href="#find-us-section" class="menu-link"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
-            <li><a href="#about-section" class="menu-link"><i class="fa-regular fa-user"></i> About</a></li>
+            <li><a href="index.html#bookings-section" class="menu-link"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
+            <li><a href="index.html#find-us-section" class="menu-link"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
+            <li><a href="index.html#about-section" class="menu-link"><i class="fa-regular fa-user"></i> About</a></li>
         </ul>
     </div>
     <div class="menu-overlay" id="menu-overlay"></div>
@@ -67,7 +74,6 @@
             <div class="hero-content">
                 <h1>Your feeding journey.<br>Our support.</h1>
                 <p>Helping you prepare, understand and navigate your baby's feeding journey with confidence.</p>
-                <!-- UPDATED: Added explore-services-btn class -->
                 <button class="cta-btn explore-services-btn">Explore our services <i class="fa-solid fa-arrow-right"></i></button>
             </div>
         </section>
@@ -76,7 +82,6 @@
         <section class="hero" id="about-section">
             <h1>Welcome to Babyfeed</h1>
             <p>Personalised antenatal and postnatal feeding education and support, delivered with care, knowledge and compassion.</p>
-            <!-- UPDATED: Added explore-services-btn class -->
             <button class="cta-btn explore-services-btn">Explore our services <i class="fa-solid fa-arrow-right"></i></button>
         </section>
 
@@ -107,47 +112,7 @@
             </div>
         </section>
 
-        <!-- Popular Services Section -->
-        <section class="services-section" id="services-section">
-            <h2>Our popular services</h2>
-            
-            <div class="service-item">
-                <div class="service-image">
-                    <img src="https://via.placeholder.com/150" alt="Consultation">
-                </div>
-                <div class="service-details">
-                    <h3>Personalised consultation</h3>
-                    <p class="price">£45</p>
-                    <p>45-minute consultation and individualised care plan.</p>
-                </div>
-            </div>
-            
-            <hr>
-
-            <div class="service-item">
-                <div class="service-image">
-                    <img src="https://via.placeholder.com/150" alt="Home Visit">
-                </div>
-                <div class="service-details">
-                    <h3>Postnatal home visit</h3>
-                    <p class="price">£100</p>
-                    <p>Practical feeding support in your own home, up to 90 minutes.</p>
-                </div>
-            </div>
-
-            <hr>
-
-            <div class="service-item">
-                <div class="service-image">
-                    <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&q=80&w=150&h=150" alt="Antenatal Workshop">
-                </div>
-                <div class="service-details">
-                    <h3>Antenatal group workshop</h3>
-                    <p class="price">£60</p>
-                    <p>Three-hour workshop per couple.</p>
-                </div>
-            </div>
-        </section>
+        <!-- REMOVED: Popular Services Section has been deleted from here -->
 
         <!-- Discovery Banner (BOOKINGS SECTION) -->
         <section class="discovery-banner" id="bookings-section">
@@ -220,12 +185,11 @@
 
     <!-- BOTTOM NAVIGATION BAR -->
     <nav class="bottom-nav">
-        <a href="#top" class="bottom-nav-item nav-link active">
+        <a href="index.html" class="bottom-nav-item nav-link active">
             <i class="fa-solid fa-house"></i>
             <span>Home</span>
         </a>
         
-        <!-- UPDATED: Bottom Nav Services -->
         <a href="javascript:void(0);" class="bottom-nav-item nav-link" id="bottom-services-btn">
             <i class="fa-regular fa-heart"></i>
             <span>Services</span>
@@ -247,4 +211,4 @@
 
     <script src="script.js"></script>
 </body>
-                </html>
+</html>
