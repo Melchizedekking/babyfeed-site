@@ -1,1 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Individual Services - BabyFeed</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="top">
 
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+447350576426">+44 7350 576426</a>
+        </div>
+        <div class="top-bar-right">
+            <i class="fa-regular fa-clock"></i>
+            <span>24/7</span>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <i class="fa-solid fa-bars menu-icon" id="hamburger-menu"></i>
+        <div class="logo">BabyFeed</div>
+        <i class="fa-solid fa-bag-shopping bag-icon"></i>
+    </header>
+
+    <!-- SLIDE-OUT MENU -->
+    <div class="side-menu" id="side-menu">
+        <div class="side-menu-header">
+            <div class="logo">BabyFeed</div>
+            <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
+        </div>
+        <ul class="side-menu-links">
+            <li><a href="index.html" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
+            
+            <li class="dropdown">
+                <a href="javascript:void(0);" class="menu-link dropdown-toggle" id="services-toggle">
+                    <i class="fa-regular fa-heart"></i> Services 
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                </a>
+                <ul class="sub-menu" id="services-submenu">
+                    <!-- This page is the Individual Services page -->
+                    <li><a href="individual-services.html" class="sub-link">Individual Services</a></li>
+                    <li><a href="#" class="sub-link">Postnatal Home Visits Support</a></li>
+                    <li><a href="#" class="sub-link">BabyFeed Packages</a></li>
+                </ul>
+            </li>
+
+            <li><a href="index.html#bookings-section" class="menu-link"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
+            <li><a href="index.html#find-us-section" class="menu-link"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
+            <li><a href="index.html#about-section" class="menu-link"><i class="fa-regular fa-user"></i> About</a></li>
+        </ul>
+    </div>
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Add your Individual Services content here in the future -->
+        <div style="padding: 20px 0;">
+            <h1 style="color: #2e5a40; font-size: 1.8rem;">Individual Services</h1>
+            <p style="color: #555; margin-top: 10px;">Content for this page will go here.</p>
+        </div>
+    </div> 
+
+    <!-- FLOATING ACTION BUTTONS (Email, Call, WhatsApp) -->
+    <div class="floating-contact-wrapper">
+        <button class="toggle-contact-btn" id="toggle-btn">
+            <i class="fa-solid fa-chevron-down" id="toggle-icon"></i>
+        </button>
+        
+        <div class="contact-options" id="contact-options">
+            <a href="mailto:admin.Babyfeed@gmail.com" class="float-btn email-btn" title="Email Us">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+447350576426" class="float-btn phone-btn" title="Call Us">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="https://wa.me/447350576426" target="_blank" class="float-btn whatsapp-btn" title="Chat on WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- BOTTOM NAVIGATION BAR -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        
+        <!-- Marked as active since we are on a Services page -->
+        <a href="javascript:void(0);" class="bottom-nav-item nav-link active" id="bottom-services-btn">
+            <i class="fa-regular fa-heart"></i>
+            <span>Services</span>
+        </a>
+
+        <a href="index.html#bookings-section" class="bottom-nav-item nav-link">
+            <i class="fa-regular fa-calendar"></i>
+            <span>Bookings</span>
+        </a>
+        <a href="index.html#find-us-section" class="bottom-nav-item nav-link">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Find us</span>
+        </a>
+        <a href="index.html#about-section" class="bottom-nav-item nav-link">
+            <i class="fa-regular fa-user"></i>
+            <span>About</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
