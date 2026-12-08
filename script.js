@@ -78,4 +78,20 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 
+    /* --- 4. "EXPLORE OUR SERVICES" BUTTONS LOGIC --- */
+    // Since both buttons have the same ID, we use querySelectorAll
+    const exploreServiceBtns = document.querySelectorAll('#explore-services-btn');
+    
+    exploreServiceBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            // 1. Open the side menu
+            openSideMenu();
+            // 2. Expand the services dropdown
+            servicesDropdown.classList.add('open');
+            // 3. Update the bottom nav highlight to show "Services" is active
+            bottomNavItems.forEach(nav => nav.classList.remove('active'));
+            bottomServicesBtn.classList.add('active');
+        });
+    });
+
 });
