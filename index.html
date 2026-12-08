@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<!-- Added id="top" to the body so the Home button always goes to the very top -->
 <body id="top">
 
     <!-- TOP BAR -->
@@ -36,9 +35,22 @@
             <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
         </div>
         <ul class="side-menu-links">
-            <!-- UPDATED: Home link now points to #top -->
             <li><a href="#top" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
-            <li><a href="#services-section" class="menu-link"><i class="fa-regular fa-heart"></i> Services</a></li>
+            
+            <!-- UPDATED: Services now acts as a dropdown toggle -->
+            <li class="dropdown">
+                <a href="javascript:void(0);" class="menu-link dropdown-toggle" id="services-toggle">
+                    <i class="fa-regular fa-heart"></i> Services 
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                </a>
+                <!-- The Sub-menu -->
+                <ul class="sub-menu" id="services-submenu">
+                    <li><a href="#services-section" class="sub-link">Individual Services</a></li>
+                    <li><a href="#services-section" class="sub-link">Postnatal Home Visits Support</a></li>
+                    <li><a href="#services-section" class="sub-link">BabyFeed Packages</a></li>
+                </ul>
+            </li>
+
             <li><a href="#bookings-section" class="menu-link"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
             <li><a href="#find-us-section" class="menu-link"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
             <li><a href="#about-section" class="menu-link"><i class="fa-regular fa-user"></i> About</a></li>
@@ -47,7 +59,6 @@
     <div class="menu-overlay" id="menu-overlay"></div>
 
     <!-- Main Container -->
-    <!-- REMOVED the id from here to prevent conflicts -->
     <div class="container">
        
         <!-- HERO CARD -->
@@ -207,15 +218,17 @@
 
     <!-- BOTTOM NAVIGATION BAR -->
     <nav class="bottom-nav">
-        <!-- UPDATED: Home link now points to #top -->
         <a href="#top" class="bottom-nav-item nav-link active">
             <i class="fa-solid fa-house"></i>
             <span>Home</span>
         </a>
-        <a href="#services-section" class="bottom-nav-item nav-link">
+        
+        <!-- UPDATED: Bottom Nav Services now opens the side menu instead of scrolling -->
+        <a href="javascript:void(0);" class="bottom-nav-item nav-link" id="bottom-services-btn">
             <i class="fa-regular fa-heart"></i>
             <span>Services</span>
         </a>
+
         <a href="#bookings-section" class="bottom-nav-item nav-link">
             <i class="fa-regular fa-calendar"></i>
             <span>Bookings</span>
@@ -232,4 +245,4 @@
 
     <script src="script.js"></script>
 </body>
-</html>
+                    </html>
