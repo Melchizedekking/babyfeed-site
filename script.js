@@ -36,8 +36,7 @@ document.addEventListener("DOMContentLoaded", function() {
     function closeSideMenu() {
         sideMenu.classList.remove('open');
         menuOverlay.classList.remove('open');
-        // Close the dropdown when the side menu is closed
-        servicesDropdown.classList.remove('open'); 
+        servicesDropdown.classList.remove('open'); // Close dropdown when menu closes
     }
 
     hamburgerMenu.addEventListener('click', openSideMenu);
@@ -59,16 +58,17 @@ document.addEventListener("DOMContentLoaded", function() {
     const bottomNavItems = document.querySelectorAll('.bottom-nav-item');
     const bottomServicesBtn = document.getElementById('bottom-services-btn');
     
-    // When bottom "Services" is clicked, open side menu and expand the dropdown
+    // When bottom "Services" is clicked
     bottomServicesBtn.addEventListener('click', function() {
         openSideMenu();
         servicesDropdown.classList.add('open'); 
         
+        // Handle active state
         bottomNavItems.forEach(nav => nav.classList.remove('active'));
         this.classList.add('active');
     });
 
-    // Handle standard bottom nav links (Home, Bookings, Find us, About)
+    // Handle standard bottom nav links
     bottomNavItems.forEach(item => {
         if(item.id !== 'bottom-services-btn') {
             item.addEventListener('click', function() {
@@ -78,17 +78,17 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 
-    /* --- 4. "EXPLORE OUR SERVICES" BUTTONS LOGIC --- */
-    // Since both buttons have the same ID, we use querySelectorAll
-    const exploreServiceBtns = document.querySelectorAll('#explore-services-btn');
+    /* --- 4. "EXPLORE OUR SERVICES" BUTTONS LOGIC (FIXED) --- */
+    // Target the class we added to the HTML
+    const exploreServiceBtns = document.querySelectorAll('.explore-services-btn');
     
     exploreServiceBtns.forEach(btn => {
         btn.addEventListener('click', function() {
-            // 1. Open the side menu
+            // Trigger the exact same actions as the bottom menu button
             openSideMenu();
-            // 2. Expand the services dropdown
             servicesDropdown.classList.add('open');
-            // 3. Update the bottom nav highlight to show "Services" is active
+            
+            // Highlight the bottom menu Services button
             bottomNavItems.forEach(nav => nav.classList.remove('active'));
             bottomServicesBtn.classList.add('active');
         });
