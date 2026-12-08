@@ -7,8 +7,13 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Custom inline CSS specifically for this page's layout -->
     <style>
+        /* Added inline style to make the logo link look normal */
+        .logo-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
         .services-header-banner {
             text-align: center;
             margin: 20px 0 30px;
@@ -171,14 +176,15 @@
     <!-- Navigation Bar -->
     <header class="navbar">
         <i class="fa-solid fa-bars menu-icon" id="hamburger-menu"></i>
-        <div class="logo">BabyFeed</div>
+        <!-- UPDATED: Made the logo a link to home -->
+        <a href="index.html" class="logo logo-link">BabyFeed</a>
         <i class="fa-solid fa-bag-shopping bag-icon"></i>
     </header>
 
     <!-- SLIDE-OUT MENU -->
     <div class="side-menu" id="side-menu">
         <div class="side-menu-header">
-            <div class="logo">BabyFeed</div>
+            <a href="index.html" class="logo logo-link">BabyFeed</a>
             <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
         </div>
         <ul class="side-menu-links">
@@ -277,7 +283,7 @@
 
         </div>
         
-        <!-- NEW: FOOTER ADDED HERE -->
+        <!-- FOOTER -->
         <footer class="site-footer">
             <h2 class="footer-logo">Babyfeed</h2>
             <p>Supporting you, one feeding journey at a time.</p>
@@ -333,4 +339,4 @@
 
     <script src="script.js"></script>
 </body>
-</html>
+                        </html>
