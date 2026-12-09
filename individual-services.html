@@ -142,16 +142,6 @@
             color: #d47a8f;
             font-size: 0.9rem;
         }
-        
-        .workshop-details {
-            background-color: rgba(255,255,255,0.5);
-            border-radius: 10px;
-            padding: 5px 10px;
-            margin-bottom: 10px;
-            font-weight: 600;
-            font-size: 0.85rem;
-            color: #333;
-        }
 
         /* Responsive tweaks for very small screens */
         @media (max-width: 360px) {
@@ -241,11 +231,13 @@
                 <p>Detailed Clinical Consultation and care plan.</p>
             </div>
 
-            <!-- Card 3: Group Workshop -->
+            <!-- Card 3: Group Workshop (UPDATED) -->
             <div class="service-card card-light-yellow">
                 <i class="fa-solid fa-users card-icon icon-yellow"></i>
                 <h3>Group Antenatal Feeding Workshop</h3>
-                <div class="workshop-details">3 hours • £60 per couple</div>
+                <p style="font-weight: 600;">3 hours</p>
+                <span class="price-tag">£60</span>
+                <p style="font-weight: 600; margin-bottom: 10px;">per couple</p>
                 <p style="font-weight: 600; margin-bottom: 10px;">Teaching includes:</p>
                 <ul class="teaching-list">
                     <li>Antenatal colostrum harvesting</li>
@@ -339,4 +331,4 @@
 
     <script src="script.js"></script>
 </body>
-                        </html>
+</html>
