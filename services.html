@@ -6,9 +6,6 @@
     <title>Services | BabyFeed</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .logo-link { text-decoration: none; color: inherit; }
-    </style>
 </head>
 <body id="top">
 
@@ -61,6 +58,7 @@
 
             <div class="accordion">
 
+                <!-- 1. INDIVIDUAL SERVICES -->
                 <div class="accordion-item">
                     <button class="accordion-header" type="button" aria-expanded="false">
                         <span>Individual Services</span>
@@ -68,10 +66,8 @@
                     </button>
                     <div class="accordion-body">
                         <div class="accordion-content individual-services">
-
                             <div class="service-grid">
 
-                                <!-- Card 1: Discovery Call -->
                                 <div class="service-card card-light-green">
                                     <i class="fa-solid fa-phone card-icon icon-green"></i>
                                     <h3>15-Minute Discovery Call</h3>
@@ -79,7 +75,6 @@
                                     <p>Introductory call, get to know you and family.</p>
                                 </div>
 
-                                <!-- Card 2: 45-Min Consultation -->
                                 <div class="service-card card-light-pink">
                                     <i class="fa-solid fa-clipboard-list card-icon icon-pink"></i>
                                     <h3>45-Minute Personalised Consultation Call</h3>
@@ -87,7 +82,6 @@
                                     <p>Detailed Clinical Consultation and care plan.</p>
                                 </div>
 
-                                <!-- Card 3: Group Workshop -->
                                 <div class="service-card card-light-yellow">
                                     <i class="fa-solid fa-users card-icon icon-yellow"></i>
                                     <h3>Group Antenatal Feeding Workshop</h3>
@@ -108,7 +102,6 @@
                                     </ul>
                                 </div>
 
-                                <!-- Card 4: Private Workshop -->
                                 <div class="service-card card-light-purple">
                                     <i class="fa-solid fa-house-chimney card-icon icon-purple"></i>
                                     <h3>Private Antenatal Feeding Workshop</h3>
@@ -130,11 +123,11 @@
                                 </div>
 
                             </div>
-
                         </div>
                     </div>
                 </div>
 
+                <!-- 2. POSTNATAL HOME VISITS SUPPORT -->
                 <div class="accordion-item">
                     <button class="accordion-header" type="button" aria-expanded="false">
                         <span>Postnatal Home Visits Support</span>
@@ -142,12 +135,59 @@
                     </button>
                     <div class="accordion-body">
                         <div class="accordion-content">
-                            <p>Reassuring, practical support in the comfort of your home once your baby has arrived.</p>
-                            <a href="postnatal-home-visits.html" class="accordion-link">View home visit support <i class="fa-solid fa-arrow-right"></i></a>
+                            <p class="accordion-subtitle">♡ Supporting you and your baby, from bump to beyond ♡</p>
+
+                            <div class="home-visits-grid">
+                                <div class="service-card card-light-purple">
+                                    <i class="fa-solid fa-house-chimney-window card-icon icon-purple"></i>
+                                    <h3>BabyFeed Postnatal Feeding Home Visit</h3>
+                                    <p style="font-weight: 600; margin-bottom: 0;">up to 90 minutes</p>
+                                    <span class="price-tag">£100</span>
+                                    <p>Clinical assessment and practical support in the comfort of your home.</p>
+                                    <ul class="teaching-list" style="margin-bottom: 15px; margin-top: 10px;">
+                                        <li>Feeding plan</li>
+                                        <li>Home visit</li>
+                                    </ul>
+                                    <p>This also includes personalised feeding plan.</p>
+                                    <p style="font-size: 0.75rem; margin-top: auto; text-align: left; width: 100%;">
+                                        <i class="fa-solid fa-location-dot" style="color: #8c6eb5; margin-right: 5px;"></i>
+                                        In Braintree, Witham, Halstead.<br>
+                                        <em>Can cover neighbouring areas with additional cost.</em>
+                                    </p>
+                                </div>
+
+                                <div class="service-card card-light-green">
+                                    <i class="fa-solid fa-house-chimney-heart card-icon icon-green"></i>
+                                    <h3>BabyFeed Gentle Start</h3>
+                                    <span class="price-tag">£125</span>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">(up to 90 minutes)</p>
+                                    <p>This is a clinical assessment and practical support in the comfort of your home.</p>
+                                    <ul class="teaching-list" style="margin-bottom: 15px; margin-top: 10px;">
+                                        <li>Home visit</li>
+                                        <li>Feeding plan</li>
+                                        <li>Follow up call</li>
+                                    </ul>
+                                    <p style="font-weight: 600; margin-top: auto;">With care plan and follow up call within 7 days.</p>
+                                </div>
+
+                                <div class="service-card card-light-pink">
+                                    <i class="fa-solid fa-users card-icon icon-pink"></i>
+                                    <h3>BabyFeed Continued Care</h3>
+                                    <span class="price-tag">£220</span>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">This includes:</p>
+                                    <ul class="teaching-list">
+                                        <li>X2 postnatal home visits for lactation support.</li>
+                                        <li>Clinical assessment and practical support in the comfort of your home.</li>
+                                        <li>Personalised Feeding plan</li>
+                                        <li>Follow up call</li>
+                                    </ul>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- 3. BABYFEED PACKAGES -->
                 <div class="accordion-item">
                     <button class="accordion-header" type="button" aria-expanded="false">
                         <span>BabyFeed Packages</span>
@@ -155,8 +195,68 @@
                     </button>
                     <div class="accordion-body">
                         <div class="accordion-content">
-                            <p>Bundled support packages that take you from pregnancy through your first weeks of feeding.</p>
-                            <a href="babyfeed-packages.html" class="accordion-link">View packages <i class="fa-solid fa-arrow-right"></i></a>
+                            <div class="package-grid">
+
+                                <div class="service-card card-light-green">
+                                    <i class="fa-solid fa-house-chimney-heart card-icon icon-green"></i>
+                                    <h3>BabyFeed Gentle Start</h3>
+                                    <span class="price-tag">£125</span>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">(up to 90 minutes)</p>
+                                    <ul class="teaching-list">
+                                        <li>Postnatal lactation home visit support in the comfort of your home.</li>
+                                        <li>Practical support and guidance</li>
+                                        <li>Follow up call</li>
+                                    </ul>
+                                </div>
+
+                                <div class="service-card card-light-pink">
+                                    <i class="fa-solid fa-users card-icon icon-pink"></i>
+                                    <h3>BabyFeed Continued Care</h3>
+                                    <span class="price-tag">£220</span>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">X2 postnatal home visit lactation support at the comfort of your own home.</p>
+                                    <ul class="teaching-list">
+                                        <li>Practical support and advice.</li>
+                                        <li>Feeding Plan</li>
+                                        <li>With follow up call</li>
+                                    </ul>
+                                </div>
+
+                                <div class="service-card card-light-green">
+                                    <h3 style="font-size: 1.3rem; margin-bottom: 5px;">The Wise<br>Prepare and Beyond</h3>
+                                    <p style="font-size: 0.75rem; margin-bottom: 10px;">This is for parents to be that want knowledge as well as wanting practical support when it is most needed.</p>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">This package includes:</p>
+                                    <ul class="teaching-list">
+                                        <li>Antenatal workshop</li>
+                                        <li>Postnatal Home Visit and feeding plan</li>
+                                        <li>Virtual Follow up</li>
+                                        <li>Weaning workshop</li>
+                                    </ul>
+                                    <div style="margin-top: auto; padding-top: 15px; width: 100%;">
+                                        <p style="font-weight: 600; margin-bottom: 5px;">All these for only</p>
+                                        <span class="price-tag" style="font-size: 1.8rem; background-color: #7ac142; color: white; padding: 5px 20px;">£300</span>
+                                    </div>
+                                </div>
+
+                                <div class="service-card card-light-yellow">
+                                    <h3 style="font-size: 1.3rem; margin-bottom: 5px;">The Wise<br>Welcome and All Round</h3>
+                                    <p style="font-size: 0.75rem; margin-bottom: 10px;">This is for parents that do not want to be stranded.</p>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">Package includes:</p>
+                                    <ul class="teaching-list">
+                                        <li>Antenatal workshop</li>
+                                        <li>Postnatal visit</li>
+                                        <li>Virtual Follow up</li>
+                                        <li>Postnatal parent education support</li>
+                                        <li>Going back to work support</li>
+                                        <li>Weaning workshop</li>
+                                    </ul>
+                                    <div style="margin-top: auto; padding-top: 15px; width: 100%;">
+                                        <p style="font-weight: 600; margin-bottom: 5px;">All these for only</p>
+                                        <span class="price-tag" style="font-size: 1.8rem; background-color: #f0c24b; color: white; padding: 5px 20px;">£500</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <p class="bottom-banner-text">Support today ♡ Stronger tomorrow</p>
                         </div>
                     </div>
                 </div>
@@ -225,5 +325,4 @@
 
     <script src="script.js"></script>
 </body>
-    </html>
-            
+</html>
