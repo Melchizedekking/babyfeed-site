@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | BabyFeed</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .logo-link { text-decoration: none; color: inherit; }
+    </style>
+</head>
+<body id="top">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+447350576426">+44 7350 576426</a>
+        </div>
+        <div class="top-bar-right">
+            <i class="fa-regular fa-clock"></i>
+            <span>24/7</span>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <i class="fa-solid fa-bars menu-icon" id="hamburger-menu"></i>
+        <a href="index.html" class="logo logo-link">BabyFeed</a>
+        <i class="fa-solid fa-bag-shopping bag-icon"></i>
+    </header>
+
+    <!-- SLIDE-OUT MENU -->
+    <div class="side-menu" id="side-menu">
+        <div class="side-menu-header">
+            <a href="index.html" class="logo logo-link">BabyFeed</a>
+            <i class="fa-solid fa-xmark close-menu" id="close-menu"></i>
+        </div>
+        <ul class="side-menu-links">
+            <li><a href="index.html" class="menu-link"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="services.html" class="menu-link"><i class="fa-regular fa-heart"></i> Services</a></li>
+            <li><a href="index.html#bookings-section" class="menu-link"><i class="fa-regular fa-calendar"></i> Bookings</a></li>
+            <li><a href="index.html#find-us-section" class="menu-link"><i class="fa-solid fa-location-dot"></i> Find us</a></li>
+            <li><a href="index.html#about-me" class="menu-link"><i class="fa-regular fa-user"></i> About</a></li>
+        </ul>
+    </div>
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- HERO IMAGE -->
+        <section class="hero-card services-hero">
+            <img src="services-hero.jpg" alt="BabyFeed services" class="hero-image services-hero-image">
+        </section>
+
+        <!-- SERVICES ACCORDION -->
+        <section class="services-menu">
+            <h1 class="services-title">Services</h1>
+
+            <div class="accordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-header" type="button" aria-expanded="false">
+                        <span>Individual Services</span>
+                        <i class="fa-solid fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-content individual-services">
+
+                            <div class="service-grid">
+
+                                <!-- Card 1: Discovery Call -->
+                                <div class="service-card card-light-green">
+                                    <i class="fa-solid fa-phone card-icon icon-green"></i>
+                                    <h3>15-Minute Discovery Call</h3>
+                                    <span class="price-tag free">Free</span>
+                                    <p>Introductory call, get to know you and family.</p>
+                                </div>
+
+                                <!-- Card 2: 45-Min Consultation -->
+                                <div class="service-card card-light-pink">
+                                    <i class="fa-solid fa-clipboard-list card-icon icon-pink"></i>
+                                    <h3>45-Minute Personalised Consultation Call</h3>
+                                    <span class="price-tag">£50</span>
+                                    <p>Detailed Clinical Consultation and care plan.</p>
+                                </div>
+
+                                <!-- Card 3: Group Workshop -->
+                                <div class="service-card card-light-yellow">
+                                    <i class="fa-solid fa-users card-icon icon-yellow"></i>
+                                    <h3>Group Antenatal Feeding Workshop</h3>
+                                    <p style="font-weight: 600; margin-bottom: 0;">3 hours</p>
+                                    <span class="price-tag">£60</span>
+                                    <p style="font-weight: 600; margin-bottom: 15px;">per couple</p>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">Teaching includes:</p>
+                                    <ul class="teaching-list">
+                                        <li>Antenatal colostrum harvesting</li>
+                                        <li>Feeding cues</li>
+                                        <li>Signs of good latch</li>
+                                        <li>Signs of good fed</li>
+                                        <li>Physiology of breast feeding</li>
+                                        <li>Practical feeding positions</li>
+                                        <li>Practical hand expression</li>
+                                        <li>Bottle feeding support</li>
+                                        <li>Take home information</li>
+                                    </ul>
+                                </div>
+
+                                <!-- Card 4: Private Workshop -->
+                                <div class="service-card card-light-purple">
+                                    <i class="fa-solid fa-house-chimney card-icon icon-purple"></i>
+                                    <h3>Private Antenatal Feeding Workshop</h3>
+                                    <p style="font-weight: 600;">3 hours<br>from the comfort of your home</p>
+                                    <span class="price-tag">£120</span>
+                                    <p style="font-weight: 600; margin-bottom: 10px;">Teaching includes:</p>
+                                    <ul class="teaching-list" style="margin-bottom: 15px;">
+                                        <li>Antenatal colostrum harvesting</li>
+                                        <li>Feeding cues</li>
+                                        <li>Signs of good latch</li>
+                                        <li>Signs of good fed</li>
+                                        <li>Physiology of breast feeding</li>
+                                        <li>Practical feeding positions</li>
+                                        <li>Practical hand expression</li>
+                                        <li>Bottle feeding support</li>
+                                        <li>Take home information</li>
+                                    </ul>
+                                    <p style="font-style: italic; font-size: 0.75rem;">The above topics or any other feeding topic that you want to know. ♡</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" type="button" aria-expanded="false">
+                        <span>Postnatal Home Visits Support</span>
+                        <i class="fa-solid fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-content">
+                            <p>Reassuring, practical support in the comfort of your home once your baby has arrived.</p>
+                            <a href="postnatal-home-visits.html" class="accordion-link">View home visit support <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" type="button" aria-expanded="false">
+                        <span>BabyFeed Packages</span>
+                        <i class="fa-solid fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-content">
+                            <p>Bundled support packages that take you from pregnancy through your first weeks of feeding.</p>
+                            <a href="babyfeed-packages.html" class="accordion-link">View packages <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Enquiry Box -->
+        <section class="enquiry-box">
+            <h3>Not sure which service is right for you?</h3>
+            <a href="https://wa.me/447350576426" target="_blank" class="enquiry-btn">
+                Make an enquiry <i class="fa-regular fa-comment-dots"></i>
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <h2 class="footer-logo">Babyfeed</h2>
+            <p>Supporting you, one feeding journey at a time.</p>
+            <p class="copyright">© Babyfeed</p>
+        </footer>
+
+    </div>
+
+    <!-- FLOATING ACTION BUTTONS -->
+    <div class="floating-contact-wrapper">
+        <button class="toggle-contact-btn" id="toggle-btn">
+            <i class="fa-solid fa-chevron-down" id="toggle-icon"></i>
+        </button>
+        <div class="contact-options" id="contact-options">
+            <a href="mailto:admin.Babyfeed@gmail.com" class="float-btn email-btn" title="Email Us">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+447350576426" class="float-btn phone-btn" title="Call Us">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="https://wa.me/447350576426" target="_blank" class="float-btn whatsapp-btn" title="Chat on WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- BOTTOM NAVIGATION BAR -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="services.html" class="bottom-nav-item nav-link active">
+            <i class="fa-regular fa-heart"></i>
+            <span>Services</span>
+        </a>
+        <a href="index.html#bookings-section" class="bottom-nav-item nav-link">
+            <i class="fa-regular fa-calendar"></i>
+            <span>Bookings</span>
+        </a>
+        <a href="index.html#find-us-section" class="bottom-nav-item nav-link">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Find us</span>
+        </a>
+        <a href="index.html#about-me" class="bottom-nav-item nav-link">
+            <i class="fa-regular fa-user"></i>
+            <span>About</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+                                        </html>
+
+  
