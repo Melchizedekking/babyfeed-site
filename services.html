@@ -273,11 +273,38 @@
         </section>
 
         <!-- Footer -->
-        <footer class="site-footer">
-            <h2 class="footer-logo">Babyfeed</h2>
-            <p>Supporting you, one feeding journey at a time.</p>
-            <p class="copyright">© Babyfeed</p>
-        </footer>
+<footer class="site-footer">
+    <a class="footer-contact" href="tel:+447350576426">07350 576426</a>
+    <a class="footer-contact" href="mailto:admin.Babyfeed@gmail.com">Admin.Babyfeed@gmail.com</a>
+
+    <div class="footer-certs">
+        <div class="cert-rcm">
+            <img src="rcm-logo.png" alt="">
+            <span>Royal College<br>of Midwives</span>
+        </div>
+        <div class="cert-fedant">
+            <img src="fedant-logo.png" alt="Federation of Antenatal and Postnatal Educators (FEDANT)">
+            <p>Registration<br>number: 14055</p>
+        </div>
+    </div>
+
+    <p class="footer-copy">©<span id="year">2026</span> BabyFeed</p>
+</footer>
+
+<style>
+    .site-footer { background: #e2e8c0; border-radius: 16px; padding: 28px 12px 20px; text-align: center; }
+    .site-footer .footer-contact { display: block; color: #5c7326; font-size: clamp(1rem, 5.2vw, 1.35rem); margin-bottom: 12px; text-decoration: underline; overflow-wrap: anywhere; }
+    .footer-certs { display: flex; justify-content: center; align-items: flex-start; gap: 24px; margin: 24px 0 18px; }
+    .cert-rcm { display: flex; align-items: center; gap: 8px; min-height: 90px; text-align: left; color: #4b2354; font-size: 0.9rem; line-height: 1.2; }
+    .cert-rcm img { width: 52px; }
+    .cert-fedant img { width: 125px; display: block; }
+    .site-footer .cert-fedant p { color: #555; font-size: 0.85rem; margin: 6px 0 0; line-height: 1.35; }
+    .site-footer .footer-copy { color: #5c7326; font-size: 0.95rem; margin: 0; }
+</style>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 
     </div>
 
